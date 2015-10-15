@@ -1,0 +1,1 @@
+https://github.com/nextgis/quickmapservices/wiki/Adding-data-source
